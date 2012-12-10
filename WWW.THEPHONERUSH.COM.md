@@ -1,4 +1,4 @@
-Buy Refurbished And Used Cell Phones At www.phonerush.com
+Buy Refurbished And Used Cell Phones At The Phone Rush
 
 Buy New, Used, and Refurbished Cell Phones from www.thephonerush.com The Phone Rush sells the cheapest iPhones, HTC Sensation, Galaxy SII, and SIII's on the web.
 
